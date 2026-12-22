@@ -1,0 +1,3 @@
+1. Thiếu `z-index` trên `.overlay`: chọn `<p class="site-name">` / `header` vì `header` có `z-index: 10` > `auto` mặc định của `.overlay`.
+2. Bỏ `position` của `.dialog`: điểm tựa của `.close-link` đổi thành `.overlay` (`fixed`).
+3. Bảng kiểm 390×844: cả 5 mục đều Đạt (`.overlay` phủ kín `z-index: 100`, `.dialog` `351px`, nút Đóng `0.75rem` vẫn gọn khi đổi cỡ chữ Lớn, `index.html` giữ `header` dính).
